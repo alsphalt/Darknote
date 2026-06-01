@@ -1,0 +1,34 @@
+{
+  "name": "dark-angel-bot",
+  "version": "1.0.0",
+  "description": "Dark Angel - A powerful panel bot for hosting management",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bot",
+    "panel",
+    "hosting",
+    "dark-angel",
+    "deadnote"
+  ],
+  "author": "deadnote",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "fs-extra": "^11.1.1",
+    "moment": "^2.29.4",
+    "chalk": "^4.1.2",
+    "figlet": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
